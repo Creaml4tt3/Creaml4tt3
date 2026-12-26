@@ -131,6 +131,7 @@ Personas for AI assistants, free and open source. Neither one trades a correct a
 - 💼 LinkedIn: https://www.linkedin.com/in/creaml4tt3
 - 👽 Reddit: https://www.reddit.com/user/creaml4tt3
 - 📘 Facebook: https://www.facebook.com/teekayu.poongkawabutr
+- 💜 Sponsor my open-source work: https://github.com/sponsors/Creaml4tt3
 
 ---
 
