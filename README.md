@@ -1,17 +1,18 @@
-# Hey, I'm Teekayu 👋
+# Hey, I'm Teekayu, or Pon 👋
 
-### Full Stack Developer • Creative Engineer • UX-driven Builder
+### Full-Stack Engineer & AI Engineer • Bangkok, Thailand
 
 I build fast, scalable, and interactive web experiences with strong attention to:
 
 - ⚡ Performance & SEO
 - 🎨 Motion UI / Interactive Experience
 - 🧠 Scalable Architecture
-- 🚀 Full Stack Engineering
+- 🚀 Full-stack Engineering
+- 🤖 AI Agents, MCP & Agent Skills
 - ✨ Frontend Experience & Micro Interaction
 
-Currently working at **Thairath News Agency** as a Full Stack Developer.
-And working at **Colab Cooperate (Web Agency)** as a Co-Founder/Full Stack Developer.
+Full-Stack Engineer & AI Engineer at **[Thairath](https://www.thairath.co.th)** since October 2023, on a news site with millions of readers every month.
+Co-founder and full-stack developer at **Colab Cooperate**, a web agency, since December 2023.
 
 ---
 
@@ -28,6 +29,7 @@ And working at **Colab Cooperate (Web Agency)** as a Co-Founder/Full Stack Devel
 
 ### Backend & Infrastructure
 
+![Bun](https://img.shields.io/badge/Bun-000?style=for-the-badge&logo=bun)
 ![Node.js](https://img.shields.io/badge/Node.js-000?style=for-the-badge&logo=node.js)
 ![Fastify](https://img.shields.io/badge/Fastify-000?style=for-the-badge&logo=fastify)
 ![Elysia](https://img.shields.io/badge/ElysiaJS-000?style=for-the-badge&logo=bun)
@@ -35,7 +37,17 @@ And working at **Colab Cooperate (Web Agency)** as a Co-Founder/Full Stack Devel
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000?style=for-the-badge&logo=postgresql)
 ![MongoDB](https://img.shields.io/badge/MongoDB-000?style=for-the-badge&logo=mongodb)
 ![Redis](https://img.shields.io/badge/Redis-000?style=for-the-badge&logo=redis)
+![BullMQ](https://img.shields.io/badge/BullMQ-000?style=for-the-badge)
 ![Docker](https://img.shields.io/badge/Docker-000?style=for-the-badge&logo=docker)
+![Grafana](https://img.shields.io/badge/Grafana-000?style=for-the-badge&logo=grafana)
+![Rust](https://img.shields.io/badge/Rust-000?style=for-the-badge&logo=rust)
+
+### AI & Agents
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-000?style=for-the-badge&logo=claude)
+![Codex](https://img.shields.io/badge/Codex-000?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-000?style=for-the-badge&logo=modelcontextprotocol)
+![Agent Skills](https://img.shields.io/badge/Agent_Skills-000?style=for-the-badge)
 
 ### Creative Development
 
@@ -43,6 +55,14 @@ And working at **Colab Cooperate (Web Agency)** as a Co-Founder/Full Stack Devel
 ![GSAP](https://img.shields.io/badge/GSAP-000?style=for-the-badge&logo=greensock)
 ![Rive](https://img.shields.io/badge/Rive-000?style=for-the-badge&logo=rive)
 ![Lottie](https://img.shields.io/badge/Lottie-000?style=for-the-badge&logo=lottiefiles)
+
+---
+
+## Thoth
+
+**[Thoth](https://thothnotes.com)** is my open-source notes app. Your notes stay on your computer as Markdown files, your AI agents share one memory, and you review the edits they propose.
+
+[Website](https://thothnotes.com) · [Source](https://github.com/Creaml4tt3/thoth) · [How I made it a second brain for my agents](https://creaml4tt3.me/en/blogs/thoth-second-brain-ai-agents)
 
 ---
 
@@ -88,7 +108,8 @@ Personas for AI assistants, free and open source. Neither one trades a correct a
 - Kubernetes & containerized deployment
 - Edge rendering & caching strategies
 - Web animation systems
-- AI-assisted workflow tooling
+- Shared memory and MCP servers for AI agents
+- Testing agent skills and personas
 
 ---
 
@@ -100,14 +121,16 @@ Personas for AI assistants, free and open source. Neither one trades a correct a
 
 ![Top Languages](./profile/top-langs.svg)
 
-![Pinned](./profile/pin-Creaml4tt3-github-readme-stats.svg)
-
 ---
 
 ## Connect
 
 - 🌐 Portfolio: https://creaml4tt3.me
-- 🖤 GitHub: https://github.com/Creaml4tt3
+- ✍️ Blog: https://creaml4tt3.me/blogs (Thai) · https://creaml4tt3.me/en/blogs (English)
+- 📇 Contact card: https://card.creaml4tt3.me
+- 💼 LinkedIn: https://www.linkedin.com/in/creaml4tt3
+- 👽 Reddit: https://www.reddit.com/user/creaml4tt3
+- 📘 Facebook: https://www.facebook.com/teekayu.poongkawabutr
 
 ---
 
