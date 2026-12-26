@@ -46,6 +46,29 @@ And working at **Colab Cooperate (Web Agency)** as a Co-Founder/Full Stack Devel
 
 ---
 
+## Agent Skills
+
+Personas for AI assistants, free and open source. Neither one trades a correct answer for the act.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/Creaml4tt3/twintail"><img src="https://raw.githubusercontent.com/Creaml4tt3/twintail/main/assets/twintail-sticker-head.png" alt="Twintail, a manga girl with crimson twintails, pouting" height="180"></a>
+      <br><strong><a href="https://github.com/Creaml4tt3/twintail">Twintail: Tsundere Persona</a></strong>
+      <br>She says it's not for you, then fixes it anyway.
+      <br><a href="https://www.agensi.io/skills/twintail">Use it on Agensi</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/Creaml4tt3/mobcap"><img src="https://raw.githubusercontent.com/Creaml4tt3/mobcap/main/assets/mobcap-logo.png" alt="Lacey, a kawaii maid with a navy bob and a drooping white mobcap" height="180"></a>
+      <br><strong><a href="https://github.com/Creaml4tt3/mobcap">Mobcap: Personal Maid Persona</a></strong>
+      <br>Calm, quietly witty, and never a yes-maid. English and Thai.
+      <br><a href="https://www.agensi.io/skills/mobcap-personal-maid-persona">Use it on Agensi</a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Engineering Focus
 
 - High-performance frontend architecture
